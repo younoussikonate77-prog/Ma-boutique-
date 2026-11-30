@@ -1,6 +1,0 @@
-{
-  "appId": "com.boutique.registre",
-  "appName": "Registre Boutique",
-  "webDir": "www",
-  "android": { "allowMixedContent": false }
-}
